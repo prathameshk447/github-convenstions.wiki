@@ -12,11 +12,12 @@
 A. We use the syntax from Conventional Commits.
 
 B. Commit messages include one of the following prefixes:
--fix: to fix bugs
--feat: to introduce new features
--chore: to make general changes
--ci: to work on continuous integration/continuous deployment
--refactor: to improve existing source code
+
+- fix: to fix bugs
+- feat: to introduce new features
+- chore: to make general changes
+- ci: to work on continuous integration/continuous deployment
+- refactor: to improve existing source code
 
 C. Commit messages should be written in the present form.
 
