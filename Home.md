@@ -7,7 +7,7 @@
 
 > Why these conventions and rules important to follow?
 -
-1.Conventions Importance:-
+                                               **1.Conventions Importance:-**
 
 A. We use the syntax from Conventional Commits.
 
@@ -35,7 +35,7 @@ G. conventional git commit tools.
 h. clear commit messages improve the overall readability of the git history.
 
 
-2.importance of seven rules of git commit:-
+                                    **2.importance of seven rules of git commit:-**
 
 
 A. Separate subject from body with a blank line.
