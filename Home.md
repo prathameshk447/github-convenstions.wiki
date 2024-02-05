@@ -9,21 +9,28 @@
 -
 1.Conventions Importance:-
 
-A. We use the syntax from Conventional Commits
+A. We use the syntax from Conventional Commits.
+
 B. Commit messages include one of the following prefixes:
 *fix: to fix bugs
 *feat: to introduce new features
 *chore: to make general changes
 *ci: to work on continuous integration/continuous deployment
 *refactor: to improve existing source code
-C. Commit messages should be written in the present form
-D. Commit messages should be written in English
-E. Commit messages should start with a lowercase character
-F. It is advisable to add the issue number to a commit message
-G. conventional git commit tools
+
+C. Commit messages should be written in the present form.
+
+D. Commit messages should be written in English.
+
+E. Commit messages should start with a lowercase character.
+
+F. It is advisable to add the issue number to a commit message.
+
+G. conventional git commit tools.
 - Generate changelogs and release notes from a project's commit messages and metadata.
 - Fully automated version management and package publishing
 - Lint commit messages
+
 h. clear commit messages improve the overall readability of the git history.
 
 
