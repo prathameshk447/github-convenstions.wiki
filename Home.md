@@ -12,11 +12,11 @@
 A. We use the syntax from Conventional Commits.
 
 B. Commit messages include one of the following prefixes:
-*fix: to fix bugs
-*feat: to introduce new features
-*chore: to make general changes
-*ci: to work on continuous integration/continuous deployment
-*refactor: to improve existing source code
+-fix: to fix bugs
+-feat: to introduce new features
+-chore: to make general changes
+-ci: to work on continuous integration/continuous deployment
+-refactor: to improve existing source code
 
 C. Commit messages should be written in the present form.
 
@@ -36,19 +36,25 @@ h. clear commit messages improve the overall readability of the git history.
 
 2.importance of seven rules of git commit:-
 
-A. Separate subject from body with a blank line
+A. Separate subject from body with a blank line.
 -Git commit messages should have a clear separation between the subject and the body. 
-B. Limit the subject line to 50 characters
+
+B. Limit the subject line to 50 characters.
 -This keeps it concise and easily scannable.
-C. Capitalize the subject line
+
+C. Capitalize the subject line.
 -it's basic grammar and it looks more professional.
-D. Do not end the subject line with a period
+
+D. Do not end the subject line with a period.
 -Commit messages are not full sentences so save that period for the end of your sentences in the body of the message
  It just looks cleaner that way.
-E. Use the imperative mood in the subject line
+
+E. Use the imperative mood in the subject line.
 -The imperative mood means you should use a command or request.
 it helps to make our message feel like an instruction rather than a statement.
-F. Wrap the body at 72 characters
+
+F. Wrap the body at 72 characters.
 -This makes it easier to read, especially if someone is reviewing your code on a smaller screen or in a terminal.
-G. Use the body to explain what and why vs. how
+
+G. Use the body to explain what and why vs. how?
 -The subject line tells us what the commit does, but the body is where you get to explain why you did it. "how" you fixed the issue. Instead, focus on the "what" you did and, most importantly, "why" you did it. This is crucial for understanding the context of the change.
