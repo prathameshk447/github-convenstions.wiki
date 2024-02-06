@@ -1,6 +1,6 @@
                                                       **Second Day Of Internship**
 
-                                                  **Questions on 7 rules of git commit**
+                                                  **Questions and answers on 7 rules of git commit**
 
 1.What are the seven rules of a good Git commit message?
 
@@ -45,7 +45,7 @@ Explain the importance of the "Use the imperative mood in the subject line" rule
 
 
 
-                                                 **Questions on git conventions**
+                                                 **Questions and answers on git conventions**
 
 
 
@@ -90,7 +90,7 @@ Interviewers may ask this question to evaluate your understanding of how standar
 
 
 
-                                                           **Questions on Git Branch**
+                                                           **Questions and answers on Git Branch**
 
 
 
@@ -141,7 +141,7 @@ Interviewers may ask this question to evaluate your understanding of how standar
 
 
 
-                                                          **Questions On Git Merge**
+                                                          **Questions and answers On Git Merge**
 
 
 
