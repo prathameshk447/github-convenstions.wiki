@@ -1,6 +1,6 @@
                                                     **First Day Of Internship**
 
-> Learn Read And Understand Git Commit Conventions And Seven Rules Of Great Git Commit
+# Learn Read And Understand Git Commit Conventions And Seven Rules Of Great Git Commit
 
 > What I Learned?
 - Importance of git commit conventions and seven rules of great git commit to make the project professional.
