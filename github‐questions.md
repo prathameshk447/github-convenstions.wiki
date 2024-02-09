@@ -1,4 +1,4 @@
-                                                      #Second Day Of Internship
+#Second Day Of Internship
 
                                                   **Questions and answers on 7 rules of git commit**
 
