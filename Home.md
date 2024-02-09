@@ -1,4 +1,4 @@
-                                                    # First Day Of Internship
+#  First Day Of Internship
 
 # Learn Read And Understand Git Commit Conventions And Seven Rules Of Great Git Commit
 
