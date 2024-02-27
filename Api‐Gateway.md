@@ -1,4 +1,4 @@
-                                                         # Internship Learning
+#                                                             Internship Learning
 # what is API Gateway?
 Ans-
 -An API gateway manages incoming requests and routes them based on key factors such as request path, headers, and query parameters, among others. 
