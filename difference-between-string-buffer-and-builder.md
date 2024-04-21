@@ -1,6 +1,6 @@
                                               # String Buffer
 String Buffer-
-String Buffer is synchronized i.e. thread safe. It means two threads can't call the methods of StringBuffer simultaneously.
+- String Buffer is synchronized i.e. thread safe. It means two threads can't call the methods of StringBuffer simultaneously.
 String Buffer is less efficient than StringBuilder.
 String Buffer was introduced in Java 1.0
 Example-
@@ -11,6 +11,7 @@ public class BufferTest{
         System.out.println(buffer);  
     }  
 }  
+
                                            # String Builder
 String Builder-
 StringBuilder is non-synchronized i.e. not thread safe. It means two threads can call the methods of StringBuilder simultaneously.
