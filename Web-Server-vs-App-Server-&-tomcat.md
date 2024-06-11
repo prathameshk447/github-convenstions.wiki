@@ -1,4 +1,5 @@
-Web Server and Application server
+                                            #Web Server and Application server
+
 A computer system that hosts websites(web pages), runs web server software (Apache, Http, IIS) it need internet connection for connecting to the web server otherwise web clients cannot connect it. Typically web server hosts multiple website
 we will categorize web server into two parts -
 - shared hosts-personal or small hosts where traffic is not more
@@ -33,4 +34,5 @@ Apache tomcat-
 -Tomcat is an open source web server that is developed by Apache software foundation
 -it can handle both static and dynamic pages static pages are created using html and dynamic page can be created using Jsp and servlet 
 -Tomcat serves the files through the http protocal
-
+-It is used widely for hosting Java-based applications on the web. 
+-It is built on Java technologies and implements the Java Servlet and Java Server Pages specifications.
