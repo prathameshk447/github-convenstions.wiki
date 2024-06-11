@@ -1,6 +1,8 @@
                                             #Web Server and Application server
+                                            
+                                            - Web Server
 
-- A computer system that hosts websites(web pages), runs web server software (Apache, Http, IIS) it need internet connection for connecting to the web server otherwise web clients cannot connect it. Typically web server hosts multiple website
+- web server- A computer system that hosts websites(web pages), runs web server software (Apache, Http, IIS) it need internet connection for connecting to the web server otherwise web clients cannot connect it. Typically web server hosts multiple website
 
 - we will categorize web server into two parts -
 
@@ -17,7 +19,7 @@ here the application server do its process finds a data in database or applicati
 examples of web server-
 -Apache http server
 -Internet information service(microsoft)
-
+                                             - Application Server
 - Application server-
 a server specifically designed to run applications, includes both hardware and software that provide an environment for programs to run
 
@@ -28,10 +30,12 @@ a server specifically designed to run applications, includes both hardware and s
 -processing data sent from another server
 
 - hypervisor-software programs that manages one or more virtual machines and help in create, start, stop and reset virtual machines 
-
+                                          
 - why we use application server
 -provides processing power and memory to run demanding applications
 -also provides the environment to run specific applications
+
+                                             - Apache tomcat
 
 - Apache tomcat-
 -Tomcat is an open source web server that is developed by Apache software foundation
